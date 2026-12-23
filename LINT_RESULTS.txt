@@ -1,0 +1,6 @@
+genvm-lint check contracts/questbrief_checker.py
+Lint passed (3 checks)
+Validation passed
+Contract: QuestBriefChecker
+Methods: 3 (2 view, 1 write)
+Note: py-genlayer: a newer runner is available.

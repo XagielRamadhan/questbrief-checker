@@ -1,0 +1,7 @@
+PASS test_brief_example_angle_warns
+PASS test_clean_draft_passes
+PASS test_em_dash_and_leading_mention_fail
+PASS test_forbidden_mainnet_claim_fails
+PASS test_generic_draft_warns_no_example
+PASS test_missing_mention_fails
+6 passed, 0 failed
