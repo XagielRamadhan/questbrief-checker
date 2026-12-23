@@ -1,0 +1,28 @@
+scored 0 (missing rules)
+{
+  "verdict": "FAIL",
+  "failures": [
+    "missing required mention @GenLayer",
+    "missing required mention @alloxdotai"
+  ],
+  "warnings": [
+    "no concrete example detected (no number, no first-person situation)"
+  ]
+}
+
+scored 0 (brief angle)
+{
+  "verdict": "REVISE",
+  "failures": [],
+  "warnings": [
+    "echoes the brief's own example angle: 'grading its own homework' (originality risk, scored 0 in a real campaign)"
+  ]
+}
+
+improvement draft
+{
+  "verdict": "PASS",
+  "failures": [],
+  "warnings": []
+}
+
