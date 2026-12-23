@@ -82,8 +82,12 @@ here is the shortened version.
 
 ## What I learned building it
 
-[PERLU KATA-KATA JULE SENDIRI: 3-5 kalimat soal pengalaman campaign-nya,
-apa yang berubah dari cara dia membaca brief sekarang, dan kenapa dia
-mau alat ini ada. Jangan submit sebelum bagian ini ditulis/disetujui
-Jule, karena Portal menolak konten yang dinilai AI-generated tanpa
-insight personal.]
+I join a lot of Web3 quests and campaign missions, and I learned the hard
+way that a good post can still score zero. In GenLayer's "Who Checks the
+AI?" campaign on Rally, my first post scored 0 because I missed required
+mentions and the quote-post, and my second attempt also scored 0 because
+the angle was too close to the brief's own suggestion. Only the third try,
+written from a personal angle, scored 208. That is why I built QuestBrief
+Checker: I want to check a draft against the mission rules before spending
+points to submit it, with validators judging the parts that code alone
+cannot.
